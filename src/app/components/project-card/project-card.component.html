@@ -1,0 +1,5 @@
+<div class="card">
+  <h3>{{ data.title }}</h3>
+  <p class="date">{{ data.date | date:'MMMM yyyy' }}</p>
+  <p [innerHTML]="data.description "></p>
+</div>

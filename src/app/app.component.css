@@ -1,0 +1,15 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f4f0;
+    color: #3b2c26;
+    margin: 0;
+  }
+  section {
+    padding: 80px 10%;
+  }
+  h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #8a4a2b;
+  }
+  

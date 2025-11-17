@@ -1,0 +1,29 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #d77a3e;
+    color: white;
+    padding: 1rem 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+  
+    a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+  
+    a:hover {
+      opacity: 0.8;
+    }
+  }
+  

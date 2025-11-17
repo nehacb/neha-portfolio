@@ -1,0 +1,8 @@
+<section class = "about">
+    <h2>About</h2>
+    <p>{{ description }}</p>
+
+    <ul *ngIf = "skills.length > 0">
+        <li *ngFor = "let skill of skills"> {{skill }}</li>
+    </ul>
+</section>

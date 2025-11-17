@@ -1,0 +1,13 @@
+.projects {
+    padding: 60px 10%;
+  
+    .grid {
+      margin-top: 25px;
+      display: grid;
+      gap: 25px;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+    padding-bottom: 40px; /* reduce large space */
+    margin-bottom: 20px;  /* small clean gap before footer */
+  }
+  

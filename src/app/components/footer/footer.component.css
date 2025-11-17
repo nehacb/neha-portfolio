@@ -1,0 +1,22 @@
+.footer {
+    background: #d77a3e;
+    padding: 1.6rem;
+    text-align: center;
+    margin-top: 80px;
+  }
+  
+  .footer a {
+    margin: 0 12px;
+    color: #ffeede;
+    font-size: 1.4rem;
+    transition: 0.3s ease;
+  }
+  
+  .footer a:hover {
+    opacity: 0.75;
+  }
+  
+  .footer {
+    margin-top: 100px;
+  }
+  
